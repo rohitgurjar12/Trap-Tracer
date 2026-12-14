@@ -1,0 +1,7 @@
+url_length
+dot_count
+uses_https
+contains_at
+hyphen_count
+question_mark_count
+digit_count

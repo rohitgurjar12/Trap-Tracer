@@ -1,0 +1,13 @@
+Project: Trap Tracer
+Selected Model: Random Forest
+Selection Criterion: Highest F1 Score
+Accuracy: 87.05%
+Precision: 84.33%
+Recall: 91.00%
+F1 Score: 87.54%
+Features: url_length, dot_count, uses_https, contains_at, hyphen_count, question_mark_count, digit_count
+Python Version: 3.13.18
+Scikit-learn Version: 1.6.1
+NumPy Version: 2.4.6
+SciPy Version: 1.16.3
+Joblib Version: 1.6.0

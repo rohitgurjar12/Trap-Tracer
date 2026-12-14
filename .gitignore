@@ -1,0 +1,20 @@
+# Python virtual environments
+.venv/
+.venv313/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Original large model
+model/phishing_model.pkl
+
+# Dataset files
+balanced_urls.csv
+extracted_features.csv
+
+# Temporary files
+*.log
+.DS_Store
+.vscode/

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trap Tracer – Phishing URL Checker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <span class="logo">Trap Tracer</span>
+  </header>
+
+  <main>
+    <h1>Check a link before you trust it</h1>
+    <p class="intro">Paste a web address to see whether it is phishing or legitimate.</p>
+
+    <form id="url-form" novalidate>
+      <label for="url-input" class="sr-only">Website address</label>
+      <input id="url-input" type="text" placeholder="https://example.com" autocomplete="off" spellcheck="false">
+      <button id="check-btn" type="submit">Check URL</button>
+    </form>
+
+    <div id="result" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <h2>What the model looks at</h2>
+    <ul>
+      <li>URL length</li>
+      <li>Number of dots</li>
+      <li>Use of HTTPS</li>
+      <li>The @ symbol</li>
+      <li>Number of hyphens</li>
+      <li>Number of question marks</li>
+      <li>Number of digits</li>
+    </ul>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
